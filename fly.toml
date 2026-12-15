@@ -1,0 +1,8 @@
+app = "zalo-gemini-bot"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[processes]
+  app = "node bot.js"

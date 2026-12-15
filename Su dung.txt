@@ -1,0 +1,12 @@
+Cách sử dụng:
+Mở file .env và thay thế bằng Token từ Zalo Bot Platform
+ cùng API Key từ Google AI Studio
+:
+env
+ZALO_BOT_TOKEN=token_bot_zalo_cua_ban
+GEMINI_API_KEY=api_key_gemini_cua_ban
+Khởi chạy bot bằng lệnh:
+powershell
+cd C:\Users\USER\.gemini\antigravity\scratch\zalo-gemini-bot
+node bot.js
+(Hoặc bạn có thể gửi Token/Key tại đây hoặc điền vào .env rồi bảo mình chạy trực tiếp giúp bạn!)
